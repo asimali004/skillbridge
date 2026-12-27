@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skillbridge-explorer"
+version = "1.0.0"
+description = "Local, directional career-transition skill-gap explorer based on O*NET"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+skillbridge = "skillbridge.__main__:main"
+
+[tool.setuptools.package-data]
+skillbridge = ["data/*.json"]
